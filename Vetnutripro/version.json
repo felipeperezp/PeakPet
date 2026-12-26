@@ -1,6 +1,6 @@
 {
   "application": "VetNutriPro",
-  "latestVersion": "4.6.2",
+  "latestVersion": "4.6.3",
   "updated": "2026-12-25",
-  "notes": "Identificación del paciente como primer módulo; panel tras planificación, numeración correlativa."
+  "notes": "Tercera estrategia C: mantener alimentación actual y ajustar exclusivamente extras."
 }

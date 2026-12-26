@@ -1,6 +1,6 @@
 {
   "application": "VetNutriPro",
-  "latestVersion": "4.6.3",
+  "latestVersion": "4.6.4",
   "updated": "2026-12-25",
-  "notes": "Tercera estrategia C: mantener alimentación actual y ajustar exclusivamente extras."
+  "notes": "Ajuste individual de snacks registrados, cantidades propuestas, recálculo proporcional y mantenimiento o retiro individual."
 }

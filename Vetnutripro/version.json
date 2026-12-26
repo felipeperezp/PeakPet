@@ -1,6 +1,6 @@
 {
   "application": "VetNutriPro",
-  "latestVersion": "4.6.5",
+  "latestVersion": "4.6.6",
   "updated": "2026-12-25",
-  "notes": "Balance energético ajustado y actual comparados con la meta; validaciones específicas para A, B y C."
+  "notes": "Quinto formato: ejecutivo con tabla paginada de transición y ajuste individual de alimentos y snacks."
 }

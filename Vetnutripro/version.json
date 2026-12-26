@@ -1,6 +1,6 @@
 {
   "application": "VetNutriPro",
-  "latestVersion": "4.6.4",
+  "latestVersion": "4.6.5",
   "updated": "2026-12-25",
-  "notes": "Ajuste individual de snacks registrados, cantidades propuestas, recálculo proporcional y mantenimiento o retiro individual."
+  "notes": "Balance energético ajustado y actual comparados con la meta; validaciones específicas para A, B y C."
 }
